@@ -7,6 +7,8 @@
 **TaoPulse** is a lightweight, zero-dependency developer toolkit and interactive workbench built for **Bittensor Subtensor 4.0 & dTAO** (Track 2: *Developer Tools & Infrastructure*, **2026 Bittensor Global Hackathon**).
 
 - **Live Interactive Workbench (GitHub Pages):** https://quankzx.github.io/bittensor-taopulse/
+- **Public Demo Video (1m09s HD):** https://youtu.be/IXsYuMZkPv4
+- **HackQuest Project Page:** https://www.hackquest.io/projects/TaoPulse
 - **Hackathon:** [2026 Bittensor Global Hackathon (HackQuest)](https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon) — Track 2 (*Developer Tools & Infrastructure*)
 
 ---
