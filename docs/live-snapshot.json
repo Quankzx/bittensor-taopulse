@@ -1,0 +1,950 @@
+{
+  "captured_at_utc": "2026-12-01T02:11:20.270324+00:00",
+  "finney_probe": {
+    "network": "finney",
+    "endpoint": "https://entrypoint-finney.opentensor.ai",
+    "chain": "Bittensor",
+    "node_version": "4.0.0-dev-da06f033663",
+    "spec_version": 497,
+    "peers": 128,
+    "is_syncing": false,
+    "best_block": 9623915,
+    "finalized_block": 9623912,
+    "finalization_lag_blocks": 3,
+    "subnet_lock_cost_rao": 224464534486,
+    "subnet_lock_cost_tao": 224.4645,
+    "rpc_latency_ms": 814.9
+  },
+  "testnet_probe": {
+    "network": "testnet",
+    "endpoint": "https://test.finney.opentensor.ai",
+    "chain": "Bittensor",
+    "node_version": "4.0.0-dev-unknown",
+    "spec_version": 497,
+    "peers": 22,
+    "is_syncing": false,
+    "best_block": 8562396,
+    "finalized_block": 8562394,
+    "finalization_lag_blocks": 2,
+    "subnet_lock_cost_rao": 1000000000,
+    "subnet_lock_cost_tao": 1.0,
+    "rpc_latency_ms": 1185.17
+  },
+  "finney_subnets": [
+    {
+      "netuid": 64,
+      "name": "Chutes",
+      "symbol": "\u0634",
+      "owner_hotkey_hex": "0x1046ddb9e982f422f9f020aa3f624ef74e9f5aa95b0ecbec5737640f36ee7c34",
+      "owner_coldkey_hex": "0x9498c2810274290765e5f04a1fbbae1fec9f152c5b1d5bf702606deddafa3626",
+      "tempo": 360,
+      "last_step": 9623563,
+      "blocks_since_last_step": 354,
+      "blocks_to_next_epoch": 6,
+      "emission_tao": 0.0,
+      "tao_in_tao": 189457.4679,
+      "alpha_in": 3206111.2339,
+      "alpha_out": 3616407.6783,
+      "alpha_price_tao": 0.059093,
+      "market_cap_tao": 403160.42,
+      "tao_in_emission": 0.007605,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 5228820.37,
+      "registered_at_block": 4531295,
+      "identity": {
+        "github": "https://github.com/chutesai/chutesDsupport@chutes.aiDhttps://chutes.aidhttps://discord.gg/chutesBreakthrough",
+        "website": "https://github.com/chutesai/chutesDsupport@chutes.aiDhttps://chutes.aidhttps://discord.gg/chutesBreakthrough",
+        "discord": "discord.gg/chutesBreakthrough"
+      },
+      "rpc_latency_ms": 789.65,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 1691.3664,
+        "spot_price_tao": 0.059093,
+        "effective_price_tao": 0.059124,
+        "slippage_pct": 0.0528
+      }
+    },
+    {
+      "netuid": 51,
+      "name": "lium.io",
+      "symbol": "\u05ea",
+      "owner_hotkey_hex": "0x9616f6edddbacde74e626ac1801f9cbb342ef76762c89ec76a2ebf51b755e407",
+      "owner_coldkey_hex": "0xa69c2a35cc92068ca11818f190f771e3f3ba283c0bb091282dc9e83ed8bad00e",
+      "tempo": 360,
+      "last_step": 9623576,
+      "blocks_since_last_step": 341,
+      "blocks_to_next_epoch": 19,
+      "emission_tao": 0.0,
+      "tao_in_tao": 188449.5447,
+      "alpha_in": 1636365.5313,
+      "alpha_out": 4885256.9992,
+      "alpha_price_tao": 0.115163,
+      "market_cap_tao": 751052.73,
+      "tao_in_emission": 0.015414,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 2910296.79,
+      "registered_at_block": 3966206,
+      "identity": {
+        "github": "https://github.com/Datura-ai/lium-io",
+        "website": "https://github.com/Datura-ai/lium-io",
+        "discord": "discord.gg/lium"
+      },
+      "rpc_latency_ms": 777.66,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 867.8703,
+        "spot_price_tao": 0.115163,
+        "effective_price_tao": 0.115225,
+        "slippage_pct": 0.0531
+      }
+    },
+    {
+      "netuid": 4,
+      "name": "Targon",
+      "symbol": "\u03b4",
+      "owner_hotkey_hex": "0xfe32e033f4c4b81bf0f1d2a35f3d2818a7e3fcb4464d54e6819b4d9ef9117a6a",
+      "owner_coldkey_hex": "0x1441e225608d4649484a40944f84673f609f858b2925af869793403096000a4d",
+      "tempo": 360,
+      "last_step": 9623623,
+      "blocks_since_last_step": 293,
+      "blocks_to_next_epoch": 67,
+      "emission_tao": 0.0,
+      "tao_in_tao": 136571.9132,
+      "alpha_in": 2629004.2484,
+      "alpha_out": 4209836.5139,
+      "alpha_price_tao": 0.051948,
+      "market_cap_tao": 355265.14,
+      "tao_in_emission": 0.006672,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 2561565.07,
+      "registered_at_block": 1411451,
+      "identity": {
+        "github": "https://github.com/manifold-inc/targonDdevs@manifold.incHhttps://targon.com",
+        "website": "https://github.com/manifold-inc/targonDdevs@manifold.incHhttps://targon.com"
+      },
+      "rpc_latency_ms": 805.44,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 1923.5878,
+        "spot_price_tao": 0.051948,
+        "effective_price_tao": 0.051986,
+        "slippage_pct": 0.0732
+      }
+    },
+    {
+      "netuid": 8,
+      "name": "Vanta",
+      "symbol": "\u03b8",
+      "owner_hotkey_hex": "0x8660016cd533e939ddd0746fe9c3f273b7d47b196afbfda8d773107e4e546107",
+      "owner_coldkey_hex": "0x8660016cd533e939ddd0746fe9c3f273b7d47b196afbfda8d773107e4e546107",
+      "tempo": 360,
+      "last_step": 9623619,
+      "blocks_since_last_step": 297,
+      "blocks_to_next_epoch": 63,
+      "emission_tao": 0.0,
+      "tao_in_tao": 95489.5377,
+      "alpha_in": 2496878.5687,
+      "alpha_out": 4171828.8317,
+      "alpha_price_tao": 0.038244,
+      "market_cap_tao": 255035.14,
+      "tao_in_emission": 0.005021,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 1605854.65,
+      "registered_at_block": 1477264,
+      "identity": {
+        "github": "https://github.com/taoshidev/vanta-network",
+        "website": "https://github.com/taoshidev/vanta-network"
+      },
+      "rpc_latency_ms": 783.42,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 2612.0835,
+        "spot_price_tao": 0.038244,
+        "effective_price_tao": 0.038284,
+        "slippage_pct": 0.1047
+      }
+    },
+    {
+      "netuid": 3,
+      "name": "Teutonic",
+      "symbol": "\u03b3",
+      "owner_hotkey_hex": "0x5a32e882565654976e92560db05ccbd2054c10e3da17f56369be0d7e6d8a090c",
+      "owner_coldkey_hex": "0x347c8a7da2e1b91ae5777c77344c6b808e8e0a81ac1a0580e3f809696a99a3c0",
+      "tempo": 360,
+      "last_step": 9623624,
+      "blocks_since_last_step": 292,
+      "blocks_to_next_epoch": 68,
+      "emission_tao": 0.0,
+      "tao_in_tao": 63410.6982,
+      "alpha_in": 3671249.5889,
+      "alpha_out": 2981866.5634,
+      "alpha_price_tao": 0.017272,
+      "market_cap_tao": 114914.21,
+      "tao_in_emission": 0.002272,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 3626506.21,
+      "registered_at_block": 4165565,
+      "identity": {
+        "github": "https://github.com/unarbos/teutonicLarbos@bittensor.com`https://www.teutonic.ai/",
+        "website": "https://github.com/unarbos/teutonicLarbos@bittensor.com`https://www.teutonic.ai/"
+      },
+      "rpc_latency_ms": 794.07,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 5780.5215,
+        "spot_price_tao": 0.017272,
+        "effective_price_tao": 0.017299,
+        "slippage_pct": 0.1577
+      }
+    },
+    {
+      "netuid": 9,
+      "name": "iota",
+      "symbol": "\u03b9",
+      "owner_hotkey_hex": "0xa87934e2f31d77a5e35f6b57493e3be29d781c2cc318bf5dfbb14420706f293d",
+      "owner_coldkey_hex": "0xa87934e2f31d77a5e35f6b57493e3be29d781c2cc318bf5dfbb14420706f293d",
+      "tempo": 360,
+      "last_step": 9623618,
+      "blocks_since_last_step": 298,
+      "blocks_to_next_epoch": 62,
+      "emission_tao": 0.0,
+      "tao_in_tao": 54190.4161,
+      "alpha_in": 2252126.3748,
+      "alpha_out": 4445960.2233,
+      "alpha_price_tao": 0.024062,
+      "market_cap_tao": 161168.62,
+      "tao_in_emission": 0.003147,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 1189292.71,
+      "registered_at_block": 1489797,
+      "identity": {
+        "github": "https://github.com/macrocosm-os/iotaPhello@macrocosmos.aiphttps://iota.macrocosmos.ai/phttps://discord.gg/adsQPnFRYBringing",
+        "website": "https://github.com/macrocosm-os/iotaPhello@macrocosmos.aiphttps://iota.macrocosmos.ai/phttps://discord.gg/adsQPnFRYBringing",
+        "discord": "discord.gg/adsQPnFRYBringing"
+      },
+      "rpc_latency_ms": 804.68,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 4148.2946,
+        "spot_price_tao": 0.024062,
+        "effective_price_tao": 0.024106,
+        "slippage_pct": 0.1845
+      }
+    },
+    {
+      "netuid": 56,
+      "name": "Gradients",
+      "symbol": "\u062c",
+      "owner_hotkey_hex": "0xc2c12c2be75e623a4d0b44564889279d35701ba436179db3a916b9bbc2b0e42c",
+      "owner_coldkey_hex": "0x629fb5f55cbaba0644d98f1a27c58301df344995268e94a7da3dd894bd02f88e",
+      "tempo": 360,
+      "last_step": 9623571,
+      "blocks_since_last_step": 346,
+      "blocks_to_next_epoch": 14,
+      "emission_tao": 0.0,
+      "tao_in_tao": 47757.9181,
+      "alpha_in": 3552793.6184,
+      "alpha_out": 3074755.5849,
+      "alpha_price_tao": 0.013442,
+      "market_cap_tao": 89089.88,
+      "tao_in_emission": 0.001774,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 2884713.78,
+      "registered_at_block": 4312927,
+      "identity": {
+        "github": "https://github.com/gradients-ai/G.O.DDinfo@gradients.iodhttps://www.gradients.io/",
+        "website": "https://github.com/gradients-ai/G.O.DDinfo@gradients.iodhttps://www.gradients.io/"
+      },
+      "rpc_latency_ms": 792.18,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 7423.6276,
+        "spot_price_tao": 0.013442,
+        "effective_price_tao": 0.013471,
+        "slippage_pct": 0.2094
+      }
+    },
+    {
+      "netuid": 34,
+      "name": "Yugos",
+      "symbol": "\u05d9",
+      "owner_hotkey_hex": "0xfa855ae0c00667324315f7a72c60361dfe7b749a4935e238413c72d921cc4572",
+      "owner_coldkey_hex": "0xb86ec4b8f6716fb3eeac6bd89f5d9d183272d7ea7fbffa5dfa0b1c619a795c91",
+      "tempo": 360,
+      "last_step": 9623593,
+      "blocks_since_last_step": 324,
+      "blocks_to_next_epoch": 36,
+      "emission_tao": 0.0,
+      "tao_in_tao": 35226.0865,
+      "alpha_in": 3051625.2677,
+      "alpha_out": 3213726.8163,
+      "alpha_price_tao": 0.011543,
+      "market_cap_tao": 72323.37,
+      "tao_in_emission": 0.001599,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 677023.75,
+      "registered_at_block": 3493948,
+      "identity": {
+        "github": "https://github.com/BitMind-AI/yugos",
+        "website": "https://github.com/BitMind-AI/yugos",
+        "discord": "discord.gg/ceSUCereV3System"
+      },
+      "rpc_latency_ms": 774.79,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 8638.447,
+        "spot_price_tao": 0.011543,
+        "effective_price_tao": 0.011576,
+        "slippage_pct": 0.2839
+      }
+    },
+    {
+      "netuid": 19,
+      "name": "blockmachine",
+      "symbol": "t",
+      "owner_hotkey_hex": "0x0af1bff38638abb04344d0ba5c236df20b7f75605045812360b61c73fefbcd66",
+      "owner_coldkey_hex": "0x98865211ddfe2da8eca36480dfb0e10a9d1af2ed627453bdcba2ca6d519b6612",
+      "tempo": 7200,
+      "last_step": 9622529,
+      "blocks_since_last_step": 1387,
+      "blocks_to_next_epoch": 5813,
+      "emission_tao": 0.0,
+      "tao_in_tao": 28658.0575,
+      "alpha_in": 3756757.818,
+      "alpha_out": 2840942.8959,
+      "alpha_price_tao": 0.007628,
+      "market_cap_tao": 50329.91,
+      "tao_in_emission": 0.001011,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 1711771.7,
+      "registered_at_block": 1956072,
+      "identity": {
+        "github": "https://github.com/taostat/blockmachine/Pteam@blockmachine.io",
+        "website": "https://github.com/taostat/blockmachine/Pteam@blockmachine.io"
+      },
+      "rpc_latency_ms": 796.54,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 13063.3226,
+        "spot_price_tao": 0.007628,
+        "effective_price_tao": 0.007655,
+        "slippage_pct": 0.3489
+      }
+    },
+    {
+      "netuid": 1,
+      "name": "Apex",
+      "symbol": "\u03b1",
+      "owner_hotkey_hex": "0xe2ee75ea11e4c5b7f5dac2e735278cfa0b1590c9856690f66653bdd85b709104",
+      "owner_coldkey_hex": "0xe2ee75ea11e4c5b7f5dac2e735278cfa0b1590c9856690f66653bdd85b709104",
+      "tempo": 99,
+      "last_step": 9623910,
+      "blocks_since_last_step": 6,
+      "blocks_to_next_epoch": 93,
+      "emission_tao": 0.0,
+      "tao_in_tao": 20757.8558,
+      "alpha_in": 3902209.7788,
+      "alpha_out": 2566222.9388,
+      "alpha_price_tao": 0.00532,
+      "market_cap_tao": 34408.91,
+      "tao_in_emission": 0.000541,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 864289.44,
+      "registered_at_block": 1497824,
+      "identity": {
+        "github": "https://github.com/macrocosm-os/apexPhello@macrocosmos.ailhttps://apex.macrocosmos.aiphttps://discord.gg/bvBDat3GyThe",
+        "website": "https://github.com/macrocosm-os/apexPhello@macrocosmos.ailhttps://apex.macrocosmos.aiphttps://discord.gg/bvBDat3GyThe",
+        "discord": "discord.gg/bvBDat3GyThe"
+      },
+      "rpc_latency_ms": 786.39,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 18708.5855,
+        "spot_price_tao": 0.00532,
+        "effective_price_tao": 0.005345,
+        "slippage_pct": 0.4817
+      }
+    },
+    {
+      "netuid": 13,
+      "name": "Data Universe",
+      "symbol": "\u03bd",
+      "owner_hotkey_hex": "0xe2a5cf7753c6a3186c9e96880554915d6959c716fd2ff80e5b8d5230ef675427",
+      "owner_coldkey_hex": "0xe2a5cf7753c6a3186c9e96880554915d6959c716fd2ff80e5b8d5230ef675427",
+      "tempo": 360,
+      "last_step": 9623614,
+      "blocks_since_last_step": 302,
+      "blocks_to_next_epoch": 58,
+      "emission_tao": 0.0,
+      "tao_in_tao": 15955.6672,
+      "alpha_in": 4475386.8424,
+      "alpha_out": 2103359.7773,
+      "alpha_price_tao": 0.003565,
+      "market_cap_tao": 23454.57,
+      "tao_in_emission": 8e-06,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 984799.75,
+      "registered_at_block": 1907637,
+      "identity": {
+        "github": "https://github.com/macrocosm-os/data-universePhello@macrocosmos.aihttps://datauniverse.macrocosmos.ai/phttps://discord.gg/adsQPnFRYScraping",
+        "website": "https://github.com/macrocosm-os/data-universePhello@macrocosmos.aihttps://datauniverse.macrocosmos.ai/phttps://discord.gg/adsQPnFRYScraping",
+        "discord": "discord.gg/adsQPnFRYScraping"
+      },
+      "rpc_latency_ms": 1796.86,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 27874.1879,
+        "spot_price_tao": 0.003565,
+        "effective_price_tao": 0.003588,
+        "slippage_pct": 0.6267
+      }
+    },
+    {
+      "netuid": 18,
+      "name": "Zeus",
+      "symbol": "\u03c3",
+      "owner_hotkey_hex": "0x3224185e023f4647c97e2f8f6470c6f57e2620eff7eca6297671f49b972ba62f",
+      "owner_coldkey_hex": "0xcc8f53be4c8d9aa2d6bb71612094ab8a122dccf81885c9574de099de65abc365",
+      "tempo": 1800,
+      "last_step": 9623013,
+      "blocks_since_last_step": 903,
+      "blocks_to_next_epoch": 897,
+      "emission_tao": 0.0,
+      "tao_in_tao": 8392.3607,
+      "alpha_in": 3121030.139,
+      "alpha_out": 3194213.5331,
+      "alpha_price_tao": 0.002689,
+      "market_cap_tao": 16981.51,
+      "tao_in_emission": 0.00033,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 905186.68,
+      "registered_at_block": 1604679,
+      "identity": {
+        "github": "https://github.com/Orpheus-AI/Zeus",
+        "website": "https://github.com/Orpheus-AI/Zeus"
+      },
+      "rpc_latency_ms": 793.43,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 36751.0313,
+        "spot_price_tao": 0.002689,
+        "effective_price_tao": 0.002721,
+        "slippage_pct": 1.1916
+      }
+    }
+  ],
+  "testnet_subnets": [
+    {
+      "netuid": 3,
+      "name": "templar",
+      "symbol": "\u03b3",
+      "owner_hotkey_hex": "0xaa29477c7ad9689f38bdcf6e0a52b67346e09d3a132677fd654c58f4fb569143",
+      "owner_coldkey_hex": "0xaa29477c7ad9689f38bdcf6e0a52b67346e09d3a132677fd654c58f4fb569143",
+      "tempo": 99,
+      "last_step": 8562393,
+      "blocks_since_last_step": 5,
+      "blocks_to_next_epoch": 94,
+      "emission_tao": 0.0,
+      "tao_in_tao": 216239.7546,
+      "alpha_in": 2447331.6601,
+      "alpha_out": 4395070.3463,
+      "alpha_price_tao": 0.088357,
+      "market_cap_tao": 604576.55,
+      "tao_in_emission": 1.4e-05,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 352699.06,
+      "registered_at_block": 403487,
+      "identity": {},
+      "rpc_latency_ms": 797.33,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 1131.2445,
+        "spot_price_tao": 0.088357,
+        "effective_price_tao": 0.088398,
+        "slippage_pct": 0.0462
+      }
+    },
+    {
+      "netuid": 2,
+      "name": "omron",
+      "symbol": "\u03b2",
+      "owner_hotkey_hex": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+      "owner_coldkey_hex": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+      "tempo": 99,
+      "last_step": 8562394,
+      "blocks_since_last_step": 4,
+      "blocks_to_next_epoch": 95,
+      "emission_tao": 0.0,
+      "tao_in_tao": 2200.0279,
+      "alpha_in": 1344122.3596,
+      "alpha_out": 3731614.5817,
+      "alpha_price_tao": 0.001637,
+      "market_cap_tao": 8307.85,
+      "tao_in_emission": 0.0,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 25418.96,
+      "registered_at_block": 5010,
+      "identity": {},
+      "rpc_latency_ms": 798.8,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 58439.3937,
+        "spot_price_tao": 0.001637,
+        "effective_price_tao": 0.001711,
+        "slippage_pct": 4.5454
+      }
+    },
+    {
+      "netuid": 5,
+      "name": "kaito",
+      "symbol": "\u03b5",
+      "owner_hotkey_hex": "0x545734b760233cff9db36ae17ec01cd00639209af337d818eb5ff60995347b1b",
+      "owner_coldkey_hex": "0x545734b760233cff9db36ae17ec01cd00639209af337d818eb5ff60995347b1b",
+      "tempo": 99,
+      "last_step": 8562304,
+      "blocks_since_last_step": 94,
+      "blocks_to_next_epoch": 5,
+      "emission_tao": 0.0,
+      "tao_in_tao": 1186.3007,
+      "alpha_in": 2048819.2111,
+      "alpha_out": 4345187.8696,
+      "alpha_price_tao": 0.000579,
+      "market_cap_tao": 3702.24,
+      "tao_in_emission": 0.0,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 1813.48,
+      "registered_at_block": 47839,
+      "identity": {},
+      "rpc_latency_ms": 781.98,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 159279.9577,
+        "spot_price_tao": 0.000579,
+        "effective_price_tao": 0.000628,
+        "slippage_pct": 8.4296
+      }
+    },
+    {
+      "netuid": 8,
+      "name": "ptn",
+      "symbol": "\u03b8",
+      "owner_hotkey_hex": "0xf88542cc87224bf8cd4aabf49dd06f89c6032f6a6b15c86b5c3293d492bcc276",
+      "owner_coldkey_hex": "0xf88542cc87224bf8cd4aabf49dd06f89c6032f6a6b15c86b5c3293d492bcc276",
+      "tempo": 99,
+      "last_step": 8562308,
+      "blocks_since_last_step": 90,
+      "blocks_to_next_epoch": 9,
+      "emission_tao": 0.0,
+      "tao_in_tao": 1016.7182,
+      "alpha_in": 1335572.1368,
+      "alpha_out": 4396015.1931,
+      "alpha_price_tao": 0.000761,
+      "market_cap_tao": 4363.23,
+      "tao_in_emission": 0.0,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 1139.4,
+      "registered_at_block": 219534,
+      "identity": {},
+      "rpc_latency_ms": 797.84,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 119597.9556,
+        "spot_price_tao": 0.000761,
+        "effective_price_tao": 0.000836,
+        "slippage_pct": 9.8356
+      }
+    },
+    {
+      "netuid": 4,
+      "name": "targon",
+      "symbol": "\u03b4",
+      "owner_hotkey_hex": "0xd2b77364d1c3b445cd69bd59f1a87dcb26c9ce3f46437d55b88b43f1c177e776",
+      "owner_coldkey_hex": "0xd2b77364d1c3b445cd69bd59f1a87dcb26c9ce3f46437d55b88b43f1c177e776",
+      "tempo": 99,
+      "last_step": 8562398,
+      "blocks_since_last_step": 0,
+      "blocks_to_next_epoch": 99,
+      "emission_tao": 0.0,
+      "tao_in_tao": 959.7481,
+      "alpha_in": 3260040.6289,
+      "alpha_out": 3136219.6889,
+      "alpha_price_tao": 0.000294,
+      "market_cap_tao": 1883.04,
+      "tao_in_emission": 0.0,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 2885.93,
+      "registered_at_block": 11432,
+      "identity": {},
+      "rpc_latency_ms": 790.35,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 307624.107,
+        "spot_price_tao": 0.000294,
+        "effective_price_tao": 0.000325,
+        "slippage_pct": 10.4194
+      }
+    },
+    {
+      "netuid": 1,
+      "name": "apex",
+      "symbol": "\u03b1",
+      "owner_hotkey_hex": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+      "owner_coldkey_hex": "0xd43593c715fdd31c61141abd04a99fd6822c8558854ccde39a5684e7a56da27d",
+      "tempo": 99,
+      "last_step": 8562395,
+      "blocks_since_last_step": 3,
+      "blocks_to_next_epoch": 96,
+      "emission_tao": 0.0,
+      "tao_in_tao": 197.7369,
+      "alpha_in": 235012.8643,
+      "alpha_out": 4119250.0895,
+      "alpha_price_tao": 0.000841,
+      "market_cap_tao": 3663.62,
+      "tao_in_emission": 0.0,
+      "alpha_out_emission": 1.0,
+      "subnet_volume_tao": 96185.11,
+      "registered_at_block": 3536,
+      "identity": {},
+      "rpc_latency_ms": 1127.91,
+      "slippage_100_tao": {
+        "trade_tao": 100.0,
+        "alpha_received": 78933.0662,
+        "spot_price_tao": 0.000841,
+        "effective_price_tao": 0.001267,
+        "slippage_pct": 50.5723
+      }
+    }
+  ],
+  "default_yuma": {
+    "config": {
+      "num_miners": 8,
+      "copier_stake_pct": 25.0,
+      "commit_reveal_delay": 2,
+      "liquid_alpha": true,
+      "kappa": 0.5,
+      "epochs": 12
+    },
+    "validators": [
+      {
+        "name": "Honest_Val_A",
+        "stake_pct": 25.0,
+        "final_dividend_pct": 25.48
+      },
+      {
+        "name": "Honest_Val_B",
+        "stake_pct": 25.0,
+        "final_dividend_pct": 25.5
+      },
+      {
+        "name": "Honest_Val_C",
+        "stake_pct": 25.0,
+        "final_dividend_pct": 25.52
+      },
+      {
+        "name": "Weight_Copier",
+        "stake_pct": 25.0,
+        "final_dividend_pct": 23.5
+      }
+    ],
+    "summary": {
+      "copier_expected_fair_pct": 25.0,
+      "copier_actual_final_pct": 23.5,
+      "avg_copier_penalty_pct": 7.0,
+      "protection_grade": "C",
+      "verdict": "VULNERABLE: Enable Commit-Reveal (delay >= 2) and Liquid Alpha to deter weight-copying."
+    },
+    "final_miner_incentives_pct": [
+      11.06,
+      14.68,
+      8.86,
+      19.06,
+      12.3,
+      11.71,
+      8.99,
+      13.34
+    ],
+    "epochs": [
+      {
+        "epoch": 1,
+        "honest_dividends_pct": 74.82,
+        "copier_dividend_pct": 25.18,
+        "copier_penalty_pct": -0.97,
+        "top_miner_incentive_pct": 19.47,
+        "incentives": [
+          15.96,
+          3.44,
+          7.02,
+          8.39,
+          14.25,
+          15.73,
+          19.47,
+          15.75
+        ]
+      },
+      {
+        "epoch": 2,
+        "honest_dividends_pct": 75.0,
+        "copier_dividend_pct": 25.0,
+        "copier_penalty_pct": 0.0,
+        "top_miner_incentive_pct": 19.8,
+        "incentives": [
+          14.99,
+          5.47,
+          5.79,
+          8.33,
+          14.74,
+          15.57,
+          19.8,
+          15.31
+        ]
+      },
+      {
+        "epoch": 3,
+        "honest_dividends_pct": 75.38,
+        "copier_dividend_pct": 24.62,
+        "copier_penalty_pct": 2.0,
+        "top_miner_incentive_pct": 18.58,
+        "incentives": [
+          17.21,
+          6.92,
+          4.43,
+          6.03,
+          14.74,
+          14.4,
+          18.58,
+          17.69
+        ]
+      },
+      {
+        "epoch": 4,
+        "honest_dividends_pct": 75.98,
+        "copier_dividend_pct": 24.02,
+        "copier_penalty_pct": 5.15,
+        "top_miner_incentive_pct": 17.42,
+        "incentives": [
+          17.06,
+          13.05,
+          6.08,
+          7.06,
+          9.66,
+          13.92,
+          17.42,
+          15.74
+        ]
+      },
+      {
+        "epoch": 5,
+        "honest_dividends_pct": 76.3,
+        "copier_dividend_pct": 23.7,
+        "copier_penalty_pct": 6.83,
+        "top_miner_incentive_pct": 18.65,
+        "incentives": [
+          18.65,
+          14.57,
+          4.94,
+          4.37,
+          11.64,
+          15.33,
+          14.49,
+          16.0
+        ]
+      },
+      {
+        "epoch": 6,
+        "honest_dividends_pct": 76.31,
+        "copier_dividend_pct": 23.69,
+        "copier_penalty_pct": 6.88,
+        "top_miner_incentive_pct": 16.83,
+        "incentives": [
+          16.83,
+          16.79,
+          3.92,
+          6.64,
+          12.41,
+          13.71,
+          13.78,
+          15.92
+        ]
+      },
+      {
+        "epoch": 7,
+        "honest_dividends_pct": 76.47,
+        "copier_dividend_pct": 23.53,
+        "copier_penalty_pct": 7.66,
+        "top_miner_incentive_pct": 18.19,
+        "incentives": [
+          14.26,
+          18.19,
+          8.83,
+          6.69,
+          12.08,
+          9.65,
+          14.32,
+          15.98
+        ]
+      },
+      {
+        "epoch": 8,
+        "honest_dividends_pct": 76.52,
+        "copier_dividend_pct": 23.48,
+        "copier_penalty_pct": 7.95,
+        "top_miner_incentive_pct": 18.36,
+        "incentives": [
+          12.67,
+          18.36,
+          8.87,
+          8.66,
+          10.74,
+          12.33,
+          12.71,
+          15.66
+        ]
+      },
+      {
+        "epoch": 9,
+        "honest_dividends_pct": 76.52,
+        "copier_dividend_pct": 23.48,
+        "copier_penalty_pct": 7.96,
+        "top_miner_incentive_pct": 17.86,
+        "incentives": [
+          10.84,
+          17.86,
+          9.71,
+          10.55,
+          12.65,
+          12.61,
+          12.35,
+          13.43
+        ]
+      },
+      {
+        "epoch": 10,
+        "honest_dividends_pct": 76.76,
+        "copier_dividend_pct": 23.24,
+        "copier_penalty_pct": 9.18,
+        "top_miner_incentive_pct": 18.02,
+        "incentives": [
+          9.28,
+          14.95,
+          6.63,
+          18.02,
+          12.51,
+          12.6,
+          12.66,
+          13.35
+        ]
+      },
+      {
+        "epoch": 11,
+        "honest_dividends_pct": 76.63,
+        "copier_dividend_pct": 23.37,
+        "copier_penalty_pct": 8.52,
+        "top_miner_incentive_pct": 17.36,
+        "incentives": [
+          10.24,
+          17.18,
+          7.85,
+          17.36,
+          10.19,
+          12.3,
+          11.04,
+          13.85
+        ]
+      },
+      {
+        "epoch": 12,
+        "honest_dividends_pct": 76.5,
+        "copier_dividend_pct": 23.5,
+        "copier_penalty_pct": 7.84,
+        "top_miner_incentive_pct": 19.06,
+        "incentives": [
+          11.06,
+          14.68,
+          8.86,
+          19.06,
+          12.3,
+          11.71,
+          8.99,
+          13.34
+        ]
+      }
+    ]
+  },
+  "default_bench": {
+    "num_requests": 40,
+    "timeout_ms": 450.0,
+    "miners": [
+      {
+        "uid": 0,
+        "hotkey": "5G9x...ApexA",
+        "requests": 40,
+        "timeouts": 0,
+        "success_rate_pct": 100.0,
+        "p50_ms": 92.69,
+        "p95_ms": 141.45,
+        "p99_ms": 154.96,
+        "quality_score": 0.94,
+        "composite_reward": 0.8661,
+        "status": "HEALTHY",
+        "projected_weight_pct": 30.28
+      },
+      {
+        "uid": 1,
+        "hotkey": "5Fh2...ChutB",
+        "requests": 40,
+        "timeouts": 0,
+        "success_rate_pct": 100.0,
+        "p50_ms": 145.24,
+        "p95_ms": 196.69,
+        "p99_ms": 215.02,
+        "quality_score": 0.9,
+        "composite_reward": 0.8017,
+        "status": "HEALTHY",
+        "projected_weight_pct": 28.03
+      },
+      {
+        "uid": 2,
+        "hotkey": "5D4k...TargC",
+        "requests": 40,
+        "timeouts": 3,
+        "success_rate_pct": 92.5,
+        "p50_ms": 228.64,
+        "p95_ms": 364.17,
+        "p99_ms": 421.39,
+        "quality_score": 0.86,
+        "composite_reward": 0.6346,
+        "status": "DEGRADED_LATENCY",
+        "projected_weight_pct": 22.19
+      },
+      {
+        "uid": 3,
+        "hotkey": "5H8m...OverD",
+        "requests": 40,
+        "timeouts": 17,
+        "success_rate_pct": 57.5,
+        "p50_ms": 284.34,
+        "p95_ms": 400.65,
+        "p99_ms": 415.12,
+        "quality_score": 0.78,
+        "composite_reward": 0.3487,
+        "status": "DEGRADED_LATENCY",
+        "projected_weight_pct": 12.19
+      },
+      {
+        "uid": 4,
+        "hotkey": "5E1z...SyblE",
+        "requests": 40,
+        "timeouts": 0,
+        "success_rate_pct": 100.0,
+        "p50_ms": 67.45,
+        "p95_ms": 88.56,
+        "p99_ms": 89.09,
+        "quality_score": 0.22,
+        "composite_reward": 0.2092,
+        "status": "LOW_QUALITY_SYBIL",
+        "projected_weight_pct": 7.31
+      }
+    ]
+  }
+}

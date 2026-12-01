@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaoPulse — Zero-Dependency Bittensor dTAO &amp; Yuma Consensus Workbench</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="mark">τP</div>
+      <div>
+        <h1>TaoPulse <span style="color:var(--tao); font-weight:500;">for Bittensor Subtensor 4.0</span></h1>
+        <div class="brand-sub">Pure-Python SCALE dTAO Explorer · Yuma Weight-Copying Lab · Axon Benchmarker</div>
+      </div>
+    </div>
+    <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
+      <span id="mode-badge" class="pill cyan">● Loading Telemetry...</span>
+      <a class="btn" href="https://github.com/Quankzx/bittensor-taopulse" target="_blank" rel="noopener">GitHub Repo (MIT)</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h2>Inspect Live Bittensor dTAO Pools &amp; Stress-Test Yuma Consensus — With Zero SDK Bloat</h2>
+        <p>
+          Decode live <code>subnetInfo_getDynamicInfo</code> SCALE payloads straight from Finney &amp; Testnet RPC without PyTorch or Rust wheels, simulate Commit-Reveal + Liquid Alpha defenses against weight-copying validators, and benchmark subnet miner axons locally.
+        </p>
+      </div>
+      <div style="display:flex; gap:8px;">
+        <button class="btn primary" id="btn-refresh-live">↻ Refresh Live RPC</button>
+      </div>
+    </section>
+
+    <section id="net-kpis" class="kpi-grid"></section>
+
+    <nav class="tabs">
+      <button class="tab-btn active" data-tab="subnets">1. Live dTAO Subnets &amp; AMM Slippage</button>
+      <button class="tab-btn" data-tab="yuma">2. Yuma Consensus &amp; Weight-Copying Lab</button>
+      <button class="tab-btn" data-tab="bench">3. Miner Axon Latency &amp; Chaos Bench</button>
+    </nav>
+
+    <!-- TAB 1: LIVE dTAO SUBNETS -->
+    <section id="tab-subnets" class="panel active">
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-head">
+            <h3>Live Decoded Bittensor dTAO Subnets (SCALE RPC)</h3>
+            <div style="display:flex; gap:8px;">
+              <button class="btn primary" id="btn-net-finney">Finney Mainnet</button>
+              <button class="btn" id="btn-net-testnet">Testnet</button>
+            </div>
+          </div>
+          <div style="overflow-x:auto;">
+            <table>
+              <thead>
+                <tr>
+                  <th>SN</th>
+                  <th>Subnet</th>
+                  <th>TAO Reserve</th>
+                  <th>Alpha Price</th>
+                  <th>Tempo / Next</th>
+                  <th>100 τ Slip</th>
+                </tr>
+              </thead>
+              <tbody id="subnets-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h3>dTAO Constant-Product AMM Slippage &amp; Registration Economics</h3>
+          </div>
+          <div class="controls">
+            <div class="ctrl">
+              <label for="amm-subnet">Select Decoded Subnet Pool</label>
+              <select id="amm-subnet"></select>
+            </div>
+            <div class="ctrl">
+              <label for="amm-trade">Stake / Trade Size (TAO)</label>
+              <input id="amm-trade" type="number" value="250" min="1" max="50000" step="10" />
+            </div>
+          </div>
+          <div id="amm-kpis" class="kpi-grid"></div>
+          <div style="font-size:12.5px; color:var(--muted); background:#060a12; border:1px solid var(--border); border-radius:9px; padding:12px;">
+            <strong style="color:var(--tao);">Subnet Lock Cost (Live RPC):</strong>
+            <span id="lock-cost-note">—</span><br/>
+            Constant-product dTAO pool equation: <code>k = tao_in × alpha_in</code>. Larger trades into shallow pools incur steep slippage; TaoPulse calculates exact expected Alpha received and price impact before committing TAO.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: YUMA CONSENSUS LAB -->
+    <section id="tab-yuma" class="panel">
+      <div class="card">
+        <div class="card-head">
+          <h3>Yuma Consensus &amp; Weight-Copying Attack Stress-Test Simulator</h3>
+          <button class="btn primary" id="btn-run-yuma">Run 12-Epoch Simulation</button>
+        </div>
+        <div class="controls">
+          <div class="ctrl">
+            <label for="ym-copier">Weight-Copier Stake (%)</label>
+            <input id="ym-copier" type="number" value="25" min="5" max="55" step="5" />
+          </div>
+          <div class="ctrl">
+            <label for="ym-cr">Commit-Reveal Delay (Epochs)</label>
+            <input id="ym-cr" type="number" value="3" min="0" max="6" step="1" />
+          </div>
+          <div class="ctrl">
+            <label for="ym-la">Liquid Alpha Bond EMA</label>
+            <select id="ym-la">
+              <option value="true" selected>Enabled (Recommended)</option>
+              <option value="false">Disabled (Static EMA)</option>
+            </select>
+          </div>
+          <div class="ctrl">
+            <label for="ym-kappa">Consensus Clip (kappa)</label>
+            <input id="ym-kappa" type="number" value="0.5" min="0.2" max="0.8" step="0.05" />
+          </div>
+        </div>
+
+        <div id="yuma-kpis" class="kpi-grid"></div>
+        <div id="yuma-verdict" style="margin-bottom:12px; font-size:13px; padding:10px 13px; border-radius:8px; border:1px solid var(--border); background:#060a12;"></div>
+        <div class="svg-wrap">
+          <svg id="yuma-svg" width="100%" height="230" viewBox="0 0 1080 230" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: MINER BENCHMARKER -->
+    <section id="tab-bench" class="panel">
+      <div class="card">
+        <div class="card-head">
+          <h3>Subnet Miner Axon Latency, Timeout &amp; Sybil Stress Benchmarker</h3>
+          <div style="display:flex; gap:10px; align-items:center;">
+            <label style="font-size:12px; color:var(--muted);">
+              Synapse Timeout (ms):
+              <input id="bn-timeout" type="number" value="450" min="100" max="2000" step="50" style="width:76px; background:#060a12; color:var(--tao); border:1px solid var(--border-hi); border-radius:6px; padding:4px 7px; font-family:var(--mono);" />
+            </label>
+            <button class="btn primary" id="btn-run-bench">Run Axon Benchmark</button>
+          </div>
+        </div>
+        <div style="overflow-x:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>UID</th>
+                <th>Miner Hotkey</th>
+                <th>Success %</th>
+                <th>p50 (ms)</th>
+                <th>p95 (ms)</th>
+                <th>Quality</th>
+                <th>Projected Weight</th>
+                <th>Health Status</th>
+              </tr>
+            </thead>
+            <tbody id="bench-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div><strong>TaoPulse v0.1.0</strong> — 2026 Bittensor Global Hackathon (Track 2: Developer Tools &amp; Infrastructure)</div>
+      <div>CLI: <code>python -m taopulse.cli probe</code> · <code>subnets</code> · <code>simulate-yuma</code> · <code>bench</code> · <code>serve</code></div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taopulse"
+version = "0.1.0"
+description = "Zero-dependency Bittensor dTAO live Subtensor RPC explorer, pure-Python SCALE decoder, Yuma Consensus weight-copying simulator, and subnet benchmarker."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Nguyen Hong Quan (Quankzx)"}]
+keywords = ["bittensor", "tao", "dtao", "subtensor", "yuma-consensus", "subnet", "devtools"]
+
+[project.scripts]
+taopulse = "taopulse.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["taopulse*"]
